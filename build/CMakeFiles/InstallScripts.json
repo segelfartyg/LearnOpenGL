@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/segelfartyg/Repos/CTest/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

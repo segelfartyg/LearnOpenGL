@@ -1,0 +1,3 @@
+/home/segelfartyg/Repos/CTest/build/CMakeFiles/main.dir
+/home/segelfartyg/Repos/CTest/build/CMakeFiles/edit_cache.dir
+/home/segelfartyg/Repos/CTest/build/CMakeFiles/rebuild_cache.dir

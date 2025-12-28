@@ -1,0 +1,1 @@
+/usr/bin/cc -g -Wl,--dependency-file=CMakeFiles/main.dir/link.d CMakeFiles/main.dir/main.c.o CMakeFiles/main.dir/glad.c.o -o main  -lglfw -lGL -lwayland-client -lwayland-cursor -lwayland-egl -lm
