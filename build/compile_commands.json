@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/segelfartyg/Repos/CTest/build",
+  "command": "/usr/bin/gcc  -I/home/segelfartyg/Repos/CTest/. -g -std=gnu11 -o CMakeFiles/main.dir/glad.c.o -c /home/segelfartyg/Repos/CTest/glad.c",
+  "file": "/home/segelfartyg/Repos/CTest/glad.c",
+  "output": "CMakeFiles/main.dir/glad.c.o"
+}
+]

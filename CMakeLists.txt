@@ -5,7 +5,7 @@ set(CMAKE_C_STANDARD 11)
 
 # Add executable
 add_executable(main
-    main.c
+    main.cpp
     glad.c
 )
 

@@ -9,7 +9,6 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/segelfartyg/Repos/CTest/glad.c" "CMakeFiles/main.dir/glad.c.o" "gcc" "CMakeFiles/main.dir/glad.c.o.d"
-  "/home/segelfartyg/Repos/CTest/main.c" "CMakeFiles/main.dir/main.c.o" "gcc" "CMakeFiles/main.dir/main.c.o.d"
   "" "main" "gcc" "CMakeFiles/main.dir/link.d"
   )
 
